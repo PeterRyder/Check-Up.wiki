@@ -1,6 +1,6 @@
 # Roadmap
 
-## Implement specific process monitoring
+## Implement specific process monitoring ![](http://upload.wikimedia.org/wikipedia/en/d/d9/Green_check.png)
   - Show list of all processes
   - Select which ones to monitor
 
