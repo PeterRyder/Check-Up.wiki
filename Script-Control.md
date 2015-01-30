@@ -1,0 +1,19 @@
+# Scripting with Check Up
+Check Up creates a scripts folder in the current working directory of the executable
+Currently any python files in this folder will be listed in the Script Control window
+These scripts can then be started or stopped within Check Up
+
+Scripts currently need a main method and a close method
+
+Example of main method:
+
+    def main():
+        print("Hello World")
+
+Example of close method:
+
+    def close():
+        print("Closing")
+
+The main method will be called when the script is started
+The close method will be called when the script is stopped
