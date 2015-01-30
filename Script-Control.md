@@ -24,6 +24,8 @@ The close method will be called when the script is stopped
 A while loop and a global variable can be combined to create a script which runs
 until you click the stop button
 
+    import time
+
     def main():
         global should_run
         print("Running script...")
