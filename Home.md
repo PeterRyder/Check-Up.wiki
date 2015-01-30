@@ -8,6 +8,7 @@
 
   - In Progress - feature/ScriptControlGUI
   - New GUI to list scripts with buttons to start/stop scripts
+  - The current wiki page containing information about scripting is located [here](https://github.com/PeterRyder/Check-Up/wiki/Script-Control)
 
 ## Add options to taskbar icon
   - Start/Stop system monitoring
