@@ -5,7 +5,7 @@
   - Select which ones to monitor
 
 ## Better script control 
-  In Progress - feature/ScriptControlGUI
+  ### In Progress - feature/ScriptControlGUI
   - New GUI to list scripts with buttons to start/stop scripts
 
 ## Add options to taskbar icon
