@@ -4,7 +4,8 @@
   - Show list of all processes
   - Select which ones to monitor
 
-## Better script control 
+## Better script control
+
   ### In Progress - feature/ScriptControlGUI
   - New GUI to list scripts with buttons to start/stop scripts
 
