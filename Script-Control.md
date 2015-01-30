@@ -1,6 +1,9 @@
 # Scripting with Check Up
+
 Check Up creates a scripts folder in the current working directory of the executable
+
 Currently any python files in this folder will be listed in the Script Control window
+
 These scripts can then be started or stopped within Check Up
 
 Scripts currently need a main method and a close method
