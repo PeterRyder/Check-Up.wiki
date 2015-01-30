@@ -20,3 +20,21 @@ Example of close method:
 
 The main method will be called when the script is started
 The close method will be called when the script is stopped
+
+A while loop and a global variable can be combined to create a script which runs
+until you click the stop button
+
+    def main():
+        global should_run
+        print("Running script...")
+
+        should_run = True    
+
+        while should_run:
+            print("Hello World")
+            time.sleep(1)
+
+    def close():
+        global should_run
+        print("Closing")
+        should_run = False
