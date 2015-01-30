@@ -40,3 +40,6 @@ until you click the stop button
         global should_run
         print("Closing")
         should_run = False
+
+
+A complete CPU Monitoring script is located within the example scripts folder [here](https://github.com/PeterRyder/Check-Up/tree/master/example%20scripts)
