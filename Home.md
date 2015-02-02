@@ -1,24 +1,4 @@
-# Roadmap
-
-## Implement specific process monitoring
-  - Show list of all processes
-  - Select which ones to monitor
-
-## Better script control
-
-  - In Progress - [feature/ScriptControlGUI](https://github.com/PeterRyder/Check-Up/tree/feature/ScriptControlGUI)
-  - New GUI to list scripts with buttons to start/stop scripts
-  - The current wiki page containing information about scripting is located [here](https://github.com/PeterRyder/Check-Up/wiki/Script-Control)
-
-## Add options to taskbar icon
-  - Start/Stop system monitoring
-  - Start/Stop all process monitoring
-
-## Data analysis of CSV file
-  - Sort data based on combined CPU and Mem usage in percentages
-
-## Fix icon
-
+# Welcome to the Check Up Wiki
 
 
 
