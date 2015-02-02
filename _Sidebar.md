@@ -1,0 +1,4 @@
+- [Home](https://github.com/PeterRyder/Check-Up/wiki)
+- How To Use
+  - [Gathering Data](https://github.com/PeterRyder/Check-Up/wiki/Gathering-Data-in-the-Background)
+  - [Script Control](https://github.com/PeterRyder/Check-Up/wiki/Script-Control)
